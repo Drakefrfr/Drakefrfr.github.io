@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+AU+SA+Guides&family=Rouge+Script&display=swap');
+/* 1. The fonts: Google Fonts → pick a heading font AND a body font → "Get embed code" → @import.
+      Paste its @import line above (it must stay the FIRST line of the file),
+      then put each font's name in --heading-font and --body-font below. */
+
+/* 2. Your palette: replace these with your Adobe Color hex codes. */
+:root {
+    --background: #2a2a2b;   /* the page */
+    --text:       #e4e4eb;   /* writing */
+    --accent:     #f6d34c;   /* headings, links, etc. */
+
+    --title-font: "Corinthia", cursive;
+    --heading-font: "Corinthia", cursive;  /* REPLACE: your heading font, from Google Fonts */
+    --body-font:    "Agrave Pro", cursive;      /* your body font, from Google Fonts */
+}
+
+/* 3. Below here, use the names: no hex codes, no font names. */
+body {
+    max-width: 800px;  /* a readable line length */
+    margin: auto;      /* centred in the window */
+    padding: 20px;     /* never touching the edges */
+    background-color: var(--background);
+    color: var(--text);
+    font-family: var(--body-font);
+}
+
+h1, h2, h3, h4 {
+    color: var(--accent);
+    font-family: var(--heading-font);
+}
+
+h1 {
+    font-size: 50px;
+    font-family: var(--title-font);
+}
+h2 {
+   font-size: 35px;
+    font-family: var(--title-font);
+}
+p {
+font-size: 30px;
+    font-family: var(--title-font);
+}
+a {
+    color: var(--accent);
+}
+li {
+font-size: 25px;
+    font-family: var(--title-font);
+}
+a:hover {
+    color: var(--text);  /* changes color when your pointer's over it */
+}
+
+img {
+    width: 75%;   /* photos shrink to fit the page */
+
+}
+th, td {
+    padding: 8px;
+}
+
+table {
+margin: 8px;
+}
