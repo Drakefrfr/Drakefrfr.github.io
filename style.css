@@ -29,6 +29,7 @@ h1, h2, h3, h4 {
     font-family: var(--heading-font);
 }
 
+
 h1 {
     font-size: 50px;
     font-family: var(--title-font);
@@ -62,4 +63,10 @@ th, td {
 
 table {
 margin: 8px;
+}
+/* The 3D viewer's size and the color behind your scene */
+model-viewer {
+    width: 100%;
+    height: 480px;
+    background-color: var(--background);
 }
